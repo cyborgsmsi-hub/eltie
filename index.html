@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فريق النخبة | Elite Team</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="mine.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Interactive Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="arabic-logo">النخبة</span>
+                <span class="english-logo">Elite</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#why-us">لماذا نحن؟</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content" data-tilt>
+                <h1 class="hero-title">نحن فريق <span class="highlight">النخبة</span></h1>
+                <p class="hero-subtitle" id="typewriter"></p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">اكتشف خدماتنا</a>
+                    <a href="#contact" class="btn btn-secondary">تواصل معنا الآن</a>
+                </div>
+            </div>
+            <div class="hero-visuals">
+                <div class="floating-tech">
+                    <i class="fa-brands fa-js"></i>
+                    <i class="fa-brands fa-python"></i>
+                    <i class="fa-brands fa-react"></i>
+                    <!-- Using React as a placeholder if dart/flutter icon isn't native, but let's use custom or text -->
+                    <span class="tech-text">C++</span>
+                    <span class="tech-text">Dart</span>
+                    <span class="tech-text">Flutter</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">حلولنا <span class="highlight">البرمجية</span></h2>
+            <div class="services-grid">
+
+                <!-- Service 1: Web Development -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-code service-icon"></i>
+                            <h3>تطوير الويب</h3>
+                            <p>تصميم وبرمجة مواقع احترافية تفاعلية.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>تقنيات الويب</h3>
+                            <div class="tech-tags">
+                                <span>JS</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <p>نستخدم أحدث التقنيات لبناء واجهات مستخدم مذهلة وسريعة الاستجابة.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Software Solutions -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-laptop-code service-icon"></i>
+                            <h3>حلول برمجية متقدمة</h3>
+                            <p>تطوير أنظمة متكاملة لحل المشكلات المعقدة.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>لغات البرمجة</h3>
+                            <div class="tech-tags">
+                                <span>C++</span>
+                                <span>Python</span>
+                            </div>
+                            <p>برمجيات قوية وموثوقة مبنية بأفضل خوارزميات الذكاء والأداء العالي.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Mobile Apps -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-mobile-screen service-icon"></i>
+                            <h3>تطبيقات الهواتف</h3>
+                            <p>تطبيقات احترافية تعمل على جميع المنصات.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>أطر العمل</h3>
+                            <div class="tech-tags">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                            </div>
+                            <p>تطبيقات سريعة، بتصميم عصري، وتعمل على نظامي iOS و Android بكفاءة.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: UI/UX Design -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-pen-nib service-icon"></i>
+                            <h3>تصميم UI/UX</h3>
+                            <p>تصميم واجهات وتجارب مستخدم احترافية وجذابة.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>أدوات التصميم</h3>
+                            <div class="tech-tags">
+                                <span>Figma</span>
+                                <span>Adobe XD</span>
+                            </div>
+                            <p>نهتم بأدق التفاصيل لنقدم تجربة مستخدم سلسة وعصرية تليق بمشروعك.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5: AI & Data Science -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-brain service-icon"></i>
+                            <h3>الذكاء الاصطناعي</h3>
+                            <p>حلول ذكية تعتمد على تعلم الآلة وتحليل البيانات.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>تقنيات الذكاء</h3>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                            </div>
+                            <p>نقوم ببناء نماذج ذكاء اصطناعي لتحسين أعمالك وأتمتة المهام المعقدة.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: API & Backend -->
+                <div class="service-card glass-effect">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-server service-icon"></i>
+                            <h3>تطوير APIs</h3>
+                            <p>بناء وهندسة قواعد البيانات والخوادم الخلفية.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>أنظمة الربط</h3>
+                            <div class="tech-tags">
+                                <span>Node.js</span>
+                                <span>REST API</span>
+                            </div>
+                            <p>ربط الأنظمة وبناء واجهات برمجية آمنة، سريعة، وقابلة للتوسع.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">لماذا تختار <span class="highlight">النخبة؟</span></h2>
+            <div class="features-grid">
+                
+                <!-- Speed -->
+                <div class="feature-item glass-effect" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-bolt feature-icon"></i>
+                    </div>
+                    <h3>سرعة الإنجاز القصوى</h3>
+                    <p>نقدر قيمة وقتك. نقدم حلولاً برمجية متكاملة في أوقات قياسية بفضل خبرات فريقنا وسرعة استجابته.</p>
+                </div>
+
+                <!-- Quality -->
+                <div class="feature-item glass-effect" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved feature-icon"></i>
+                    </div>
+                    <h3>حماية وكود نظيف</h3>
+                    <p>لا نبحث عن الحل الأسهل، بل الأفضل. أكوادنا مبنية لتكون آمنة، قابلة للتطوير، وخالية من الثغرات.</p>
+                </div>
+
+                <!-- Support -->
+                <div class="feature-item glass-effect" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-headset feature-icon"></i>
+                    </div>
+                    <h3>دعم فني متواصل</h3>
+                    <p>نحن لا نسلمك الكود ونمضي. فريقنا جاهز للدعم المستمر ومعالجة أي استفسار لتشغيل نظامك بنجاح دائم.</p>
+                </div>
+
+                <!-- Innovation -->
+                <div class="feature-item glass-effect" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-lightbulb feature-icon"></i>
+                    </div>
+                    <h3>ابتكار لا حدود له</h3>
+                    <p>نضع لمسات من الإبداع والذكاء الاصطناعي في مشاريعك لنجعل تطبيقك يتفوق بقوة على المنافسين.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">ابقَ على <span class="highlight">تواصل</span></h2>
+            <div class="contact-wrapper glass-effect">
+                <div class="contact-info">
+                    <h3>أرقام الواتساب</h3>
+                    <div class="contact-item">
+                        <a href="https://wa.me/9647755360561?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%86%D8%AE%D8%A8%D8%A9%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A9%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9%20%D9%85%D9%86%D9%83%D9%85." target="_blank" class="contact-link">
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span dir="ltr">+964 775 536 0561</span>
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <a href="https://wa.me/9647721230011?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%86%D8%AE%D8%A8%D8%A9%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A9%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9%20%D9%85%D9%86%D9%83%D9%85." target="_blank" class="contact-link">
+                            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                            <span dir="ltr">+964 772 123 0011</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h3>منصاتنا</h3>
+                    <div class="contact-item">
+                        <a href="https://instagram.com/e_lite_8" target="_blank" class="contact-link instagram">
+                            <i class="fa-brands fa-instagram instagram-icon"></i>
+                            <span>@e_lite_8</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 - فريق <strong>النخبة (Elite)</strong>.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
